@@ -65,3 +65,11 @@ li { padding-bottom: 7px; }
 @media print {
   html { font-family: georgia, serif; font-size: 14px; }
 }
+
+/* red PDF badge before paper links, as on the reference site */
+a.pdf {
+  padding-left: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M3 1h7l3 3v11H3z' fill='%23fff' stroke='%23999'/%3E%3Cpath d='M10 1v3h3' fill='none' stroke='%23999'/%3E%3Crect x='1' y='8' width='11' height='6' rx='1' fill='%23d9261c'/%3E%3Ctext x='6.5' y='12.6' font-family='Arial' font-size='4.6' font-weight='bold' fill='%23fff' text-anchor='middle'%3EPDF%3C/text%3E%3C/svg%3E");
+  background-position: 0 50%;
+  background-repeat: no-repeat;
+}
