@@ -51,7 +51,7 @@ li { padding-bottom: 7px; }
 
 @media print { html { font-family: georgia, serif; font-size: 14px; } }
 
-p { text-align: justify; }
+p { text-align: left; }
 
 /* red SSRN badge before paper links (links go to the SSRN abstract page, not a PDF) */
 a.pdf {
@@ -60,3 +60,14 @@ a.pdf {
   background-position: 0 50%;
   background-repeat: no-repeat;
 }
+
+/* phones: one left-aligned column, no centering */
+@media (max-width: 62rem) {
+  #wrapper { text-align: left; }
+  #left, #right { display: block; }
+  #left { max-width: 37.215rem; padding-right: 1rem; padding-bottom: 0; }
+  #right { margin-top: 0; }
+}
+/* black accents: bar across the top, short rule under the name */
+body { border-top: 6px solid #111; padding-top: 1.5rem; }
+h1::after { content: ""; display: block; width: 3rem; height: 3px; background: #111; margin-top: 1rem; }
