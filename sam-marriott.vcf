@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Marriott;Sam;;;
+FN:Sam Marriott
+TITLE:Quantitative Researcher & Developer
+ORG:Fordham University - MS Quantitative Finance
+EMAIL;TYPE=INTERNET,PREF:sm300@fordham.edu
+TEL;TYPE=CELL:+1-902-229-6025
+URL;TYPE=Website:https://smar-01.github.io/
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/samueltmarriott/
+URL;TYPE=SSRN:https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10967888
+NOTE:Met at Predict 2026. Prediction markets, order books, forecasting.
+END:VCARD

@@ -1,0 +1,67 @@
+/* Layout after the Solo Jekyll template, https://github.com/chibicode/solo
+   MIT license, http://chibicode.mit-license.org/ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 2rem 0 5rem;
+  color: #333;
+  background: #fff;
+}
+
+a { color: #0074d9; text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+
+h1, h2, h3 {
+  margin: 0 0 0.5rem -0.1rem;
+  line-height: 1;
+  color: #111;
+  text-rendering: optimizeLegibility;
+}
+
+h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+h2 { margin-top: 2rem; font-size: 1.25rem; margin-bottom: 0.75rem; }
+
+@media (min-width: 30rem) {
+  h1 { font-size: 3rem; margin-bottom: 3rem; }
+  h2 { margin-top: 2.5rem; font-size: 1.5rem; margin-bottom: 1rem; }
+}
+
+p, ul { margin-top: 0; margin-bottom: 1rem; }
+p { text-align: justify; }
+ul { padding-left: 1.5rem; }
+li { padding-bottom: 7px; }
+
+.container {
+  max-width: 37.215rem; /* golden-ratio column */
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+#wrapper { width: 100%; text-align: center; }
+
+#left, #right {
+  display: inline-block;
+  vertical-align: top;
+  text-align: left;
+}
+
+#left { max-width: 14rem; padding-bottom: 2rem; padding-right: 5rem; }
+#left p { text-align: left; margin-bottom: 0.6rem; }
+#right { margin-top: -2rem; }
+
+@media (max-width: 52rem) {
+  #left { max-width: 37.215rem; width: 100%; padding-right: 1rem; padding-bottom: 0; }
+  #right { margin-top: 0; }
+}
+
+@media print {
+  html { font-family: georgia, serif; font-size: 14px; }
+}
