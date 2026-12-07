@@ -1,70 +1,57 @@
-/* Layout after the Solo Jekyll template, https://github.com/chibicode/solo
-   MIT license, http://chibicode.mit-license.org/ */
+/* Solo Jekyll template css, https://github.com/chibicode/solo
+   MIT license, http://chibicode.mit-license.org/
+   Same rules and layout as jan.leike.name. */
 
-*, *::before, *::after { box-sizing: border-box; }
+html { font-family: sans-serif; -ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
 
-html {
-  font-family: Helvetica, Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.5;
-  -webkit-text-size-adjust: 100%;
+@media (min-width: 30rem) {
+  html { font-size: 16px; }
+  body { margin-top: 2rem; }
 }
 
-body {
-  margin: 2rem 0 5rem;
-  color: #333;
-  background: #fff;
-}
+body { margin: 2rem 0 5rem; color: #333; }
 
 a { color: #0074d9; text-decoration: none; }
 a:hover, a:focus { text-decoration: underline; }
 
-h1, h2, h3 {
+h1, h2, h3, h4, h5, h6 {
   margin: 0 0 0.5rem -0.1rem;
   line-height: 1;
   color: #111;
   text-rendering: optimizeLegibility;
 }
 
-h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+h1 { font-size: 2.5rem; margin-bottom: 1rem; white-space: nowrap; }
+@media (min-width: 30rem) { h1 { font-size: 3rem; margin-bottom: 3rem; } }
+
 h2 { margin-top: 2rem; font-size: 1.25rem; margin-bottom: 0.75rem; }
+@media (min-width: 30rem) { h2 { margin-top: 2.5rem; font-size: 1.5rem; margin-bottom: 1rem; } }
 
-@media (min-width: 30rem) {
-  h1 { font-size: 3rem; margin-bottom: 3rem; }
-  h2 { margin-top: 2.5rem; font-size: 1.5rem; margin-bottom: 1rem; }
-}
+h3, h4, h5, h6 { margin-top: 1.5rem; font-size: 1rem; }
 
-p, ul { margin-top: 0; margin-bottom: 1rem; }
-p { text-align: justify; }
-ul { padding-left: 1.5rem; }
+p, ul, ol, dl, table, pre, blockquote { margin-top: 0; margin-bottom: 1rem; }
+ul, ol { padding-left: 1.5rem; }
 li { padding-bottom: 7px; }
 
 .container {
-  max-width: 37.215rem; /* golden-ratio column */
+  max-width: 37.215rem; /* column widths are in the golden ratio */
   margin: 0 auto;
   padding: 0 1rem;
 }
 
 #wrapper { width: 100%; text-align: center; }
 
-#left, #right {
-  display: inline-block;
-  vertical-align: top;
-  text-align: left;
-}
+#left, #right { display: inline-block; vertical-align: top; text-align: left; }
 
 #left { max-width: 14rem; padding-bottom: 2rem; padding-right: 5rem; }
-#left p { text-align: left; margin-bottom: 0.6rem; }
-#right { margin-top: -2rem; }
+@media (min-width: 30rem) { #left { max-width: 19rem; padding-right: 3rem; } } /* fits "Sam Marriott" on one line */
+#left p { text-align: left; }
+#right { margin-top: -2rem; /* to compensate for h2 */ }
 
-@media (max-width: 52rem) {
-  #left { max-width: 37.215rem; width: 100%; padding-right: 1rem; padding-bottom: 0; }
-  #right { margin-top: 0; }
-}
+@media print { html { font-family: georgia, serif; font-size: 14px; } }
 
-@media print {
-  html { font-family: georgia, serif; font-size: 14px; }
-}
+p { text-align: justify; }
 
 /* red SSRN badge before paper links (links go to the SSRN abstract page, not a PDF) */
 a.pdf {
